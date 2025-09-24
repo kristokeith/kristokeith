@@ -13,7 +13,8 @@
 
 Here are some ideas to get you started:
 
-- 🌱 I’m currently learning at [Politeknik Negeri Malang](https://www.polinema.ac.id/)
+- 🎓 I’m a graduate of [Politeknik Negeri Malang](https://www.polinema.ac.id/)
+- 💼 Currently working at [**Jawa Timur Park Group**](https://www.jtp.id/)
 - 📫 How to reach me: **keithcahyawiyanata@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
