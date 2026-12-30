@@ -7,10 +7,6 @@
 
 ![GitHub followers](https://img.shields.io/github/followers/kristokeith?style=social) ![GitHub User's stars](https://img.shields.io/github/stars/kristokeith?style=social)<img src="https://komarev.com/ghpvc/?username=kristokeith" alt="kristokeith" />
 
-
-<!-- Trophy GITHUB -->
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kristokeith&theme=dracula&column=7" alt="kristokeith" /></a> </p>
-
 Here are some ideas to get you started:
 
 - 🎓 I’m a graduate of [Politeknik Negeri Malang](https://www.polinema.ac.id/)
